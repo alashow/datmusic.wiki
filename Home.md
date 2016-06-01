@@ -1,10 +1,13 @@
 ## Setup
 * Clone project to your server
 * Create "dl" folder with read & write permissions
+* (Optional) Create "cache" folder with read & write permissions
 * Change your app url in js/app.js (in config)
 * Get your token ([instructions below](https://github.com/alashow/music/wiki/home#how-to-get-your-own-token))
 * Update your token in app.js and in php files.
 * Minify app.js to app.min.js or just change link to js in index.html (you can minify js here http://refresh-sf.com)
+
+You can config apo in helper.php and in app.js (config object).
 
 ## Pretty url mode
 Pretty url mode converts [long links with long numbers](https://datmusic.xyz/download.php?audio_id=16051160_137323200) links to ["pretty" links](https://datmusic.xyz/JjGBD:AEnvc). [converter gist](https://gist.github.com/alashow/07d9ef9c02ee697ab47d)
